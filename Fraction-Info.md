@@ -13,13 +13,7 @@ Fraction(numerator, denominator)<br/>
     :param numerator: The numerator.<br/>
     :param denominator: The denominator.<br/>
   
-evaluate()
-    Evaluates the Fraction. Returns the int value of the Fraction if it
-    exists, or the float value if not.
-    :return: the int or Float value of the Fraction.
+_evaluate()_ evaluates the Fraction. It returns the int value of the Fraction if it exists, or the float value if not.
 
-input_fraction()
-    Allows the user to input a Fraction in the form "\<sign>\<numerator> /
-    \<denominator>". Whitespace between elements is ignored.
-    :return: The Fraction the user input.
+_input_fraction()_ allows the user to input a Fraction in the form "\<sign>\<numerator> / \<denominator>". Whitespace between elements is ignored. Returns the Fraction the user input.
 
