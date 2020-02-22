@@ -6,14 +6,14 @@ The boolean representation of is True if the numerator is nonzero, False if it i
 
 The +, -, *, /, \**, >, <, ==, >=, <=, and != operators have all been overloaded to work with Fractions. All return a Fraction when one or both operands are Fractions.
 
-**Methods:**
+# Methods
 
 Fraction(numerator, denominator)<br/>
     Initialize a Fraction. Arguments are the numerator and denominator, both ints.<br/>
     :param numerator: The numerator.<br/>
     :param denominator: The denominator.<br/>
   
-_evaluate()_ evaluates the Fraction. It returns the int value of the Fraction if it exists, or the float value if not.
+**evaluate()** evaluates the Fraction. It returns the int value of the Fraction if it exists, or the float value if not.
 
-_input_fraction()_ allows the user to input a Fraction in the form "\<sign>\<numerator> / \<denominator>". Whitespace between elements is ignored. Returns the Fraction the user input.
+**input_fraction()** allows the user to input a Fraction in the form "\<sign>\<numerator> / \<denominator>". Whitespace between elements is ignored. Returns the Fraction the user input.
 
