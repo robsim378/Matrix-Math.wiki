@@ -1,6 +1,6 @@
-Fractions are defined by a numerator and a denominator, both of which are ints. Fractions of this class are always reduced, as every method in the class reduces itself at the end. 
+Fractions are defined by a numerator and a denominator, both of which are ints. Fractions of this class are always reduced, as every method in the class reduces itself at the end. If the fraction is negative, the numerator will always carry the sign.
 
-Fractions are represented as a string as "A/B", with A being the numerator and B being the denominator.
+Fractions are represented as a string as "A/B", with A being the numerator and B being the denominator. If the denominator is 1, the "/B" will be omitted and it will appear as "A".
 
 The boolean representation of is True if the numerator is nonzero, False if it is zero.
 
