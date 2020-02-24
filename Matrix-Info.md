@@ -1,4 +1,4 @@
-Matrices are an m x n grid of Fractions, where m and n are integers greater than 1.
+Matrices are an m x n grid of Fractions, where m and n are integers greater than 0.
 
 The string representation of a Matrix begins with a '[' and ends with a ']', with all the numbers aligned in between. Example of a 4 x 3 Matrix:
 
@@ -9,9 +9,9 @@ The string representation of a Matrix begins with a '[' and ends with a ']', wit
           -2        -2        0         -2    ]
 
 
-The boolean representation of is True if the numerator is nonzero, False if it is zero.
+The boolean representation of a Matrix is False if all elements are 0 and True in all other cases.
 
-The +, -, *, /, \**, >, <, ==, >=, <=, and != operators have all been overloaded to work with Fractions. All return a Fraction when one or both operands are Fractions.
+The +, -, *, \**, ==, and != operators have all been overloaded to work with Matrices. The + and - operator add or subtract the corresponding elements in the two matrices, the \** operator performs matrix multiplication on the two, and the == and != operators check if the two matrices are the same.
 
 # Methods
 
