@@ -2,11 +2,11 @@ Matrices are an m x n grid of Fractions, where m and n are integers greater than
 
 The string representation of a Matrix begins with a '[' and ends with a ']', with all the numbers aligned in between. Example of a 4 x 3 Matrix:
 
-[    3         -3        0         3     
+     [    3         -3        0         3     
 
-     4         -1        -3        3     
+          4         -1        -3        3     
 
-     -2        -2        0         -2    ]
+          -2        -2        0         -2    ]
 
 
 The boolean representation of is True if the numerator is nonzero, False if it is zero.
