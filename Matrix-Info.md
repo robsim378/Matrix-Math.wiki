@@ -1,6 +1,7 @@
 Matrices are an m x n grid of Fractions, where m and n are integers greater than 1.
 
 The string representation of a Matrix begins with a '[' and ends with a ']', with all the numbers aligned in between. Example of a 4 x 3 Matrix:
+
 [    3         -3        0         3     
 
      4         -1        -3        3     
