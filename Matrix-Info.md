@@ -16,3 +16,8 @@ The +, -, *, \**, ==, and != operators have all been overloaded to work with Mat
 # Methods
 
 **Matrix(rows, cols)** initializes a Matrix. All Matrices are initialized as a rows x cols Matrix containing only zeroes.
+
+**find_determinant()** finds the determinant of the Matrix it is used on, if it exists, and stores it. Returns the determinant if it exists or None if the matrix has no determinant.
+
+**find_inverse** finds the inverse of the Matrix it is used on and returns the inverse as a Matrix if it exists or None if the Matrix has no inverse.
+
