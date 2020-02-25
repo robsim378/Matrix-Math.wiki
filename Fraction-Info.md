@@ -8,10 +8,7 @@ The +, -, *, /, \**, >, <, ==, >=, <=, and != operators have all been overloaded
 
 # Methods
 
-Fraction(numerator, denominator)<br/>
-    Initialize a Fraction. Arguments are the numerator and denominator, both ints.<br/>
-    :param numerator: The numerator.<br/>
-    :param denominator: The denominator.<br/>
+**Fraction(numerator, denominator)** initializes a Fraction. Arguments are the numerator and denominator, both ints.
   
 **evaluate()** evaluates the Fraction. It returns the int value of the Fraction if it exists, or the float value if not.
 
