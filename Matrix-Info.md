@@ -14,4 +14,5 @@ The boolean representation of a Matrix is False if all elements are 0 and True i
 The +, -, *, \**, ==, and != operators have all been overloaded to work with Matrices. The + and - operator add or subtract the corresponding elements in the two matrices, the \** operator performs matrix multiplication on the two, and the == and != operators check if the two matrices are the same.
 
 # Methods
-TODO: Add documentation for all relevant methods in the Matrix class.
+
+**Matrix(rows, cols)** initializes a Matrix. All Matrices are initialized as a rows x cols Matrix containing only zeroes.
