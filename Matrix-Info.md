@@ -31,8 +31,9 @@ The +, -, *, \**, ==, and != operators have all been overloaded to work with Mat
 
 **gaussian_elimination()** computes the reduced row echelon form of the Matrix on which it is used and stores it. Returns the reduced row echelon form matrix.
 
-**TODO: Finish documenting find_solution**
-**find_solution** computes the solution of the augmented matrix it is used on and stores it. The solution can be either None if there is no solution, an n x 1 matrix, where n is the number of variables, if there is a unique solution, or a list of m lists
+**find_solution** computes the solution of the augmented matrix it is used on and stores it. The solution can be either None if there is no solution, an n x 1 matrix where n is the number of variables if there is a unique solution, or a list of m lists where m is the number of independent variables if there are infinite solutions. Each of the m lists contains two entries: the number of the independent variable (e.g. if x2 is the independent variable, the first entry will be 2) and the n x 1 matrix representing the vector associated with that independent variable.
+
+**output_solution()** returns the solution of the Matrix  as a formatted string. If there is no solution, returns None.
 
 **find_inverse** finds the inverse of the Matrix it is used on and returns the inverse as a Matrix if it exists or None if the Matrix has no inverse.
 
