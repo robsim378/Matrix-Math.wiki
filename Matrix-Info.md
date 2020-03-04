@@ -35,5 +35,6 @@ The +, -, \*, \*\*, ==, and != operators have all been overloaded to work with M
 
 **output_solution()** returns the solution of the Matrix  as a formatted string. If there is no solution, returns None.
 
-**find_inverse** finds the inverse of the Matrix it is used on and returns the inverse as a Matrix if it exists or None if the Matrix has no inverse.
+**find_inverse()** finds the inverse of the Matrix it is used on and returns the inverse as a Matrix if it exists or None if the Matrix has no inverse.
 
+**input_matrix()** allows the user to input a Matrix.
