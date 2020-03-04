@@ -11,7 +11,7 @@ The string representation of a Matrix begins with a '[' and ends with a ']', wit
 
 The boolean representation of a Matrix is False if all elements are 0 and True in all other cases.
 
-The +, -, *, \**, ==, and != operators have all been overloaded to work with Matrices. The + and - operator add or subtract the corresponding elements in the two matrices, the * operator performs matrix multiplication on the two, the \** operator multiplies the matrix on the left by itself n times, where n is the second operand, and the == and != operators check if the two matrices are the same.
+The +, -, \*, \*\*, ==, and != operators have all been overloaded to work with Matrices. The + and - operator add or subtract the corresponding elements in the two matrices, the * operator performs matrix multiplication on the two, the \** operator multiplies the matrix on the left by itself n times, where n is the second operand, and the == and != operators check if the two matrices are the same.
 
 # Methods
 
