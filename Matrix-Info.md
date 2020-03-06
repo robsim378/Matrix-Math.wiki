@@ -25,7 +25,7 @@ The +, -, \*, \*\*, ==, and != operators have all been overloaded to work with M
 
 **add_row(first_row, factor, second_row)** adds the elements of the first row multiplied by *factor* to their corresponding elements in the second row and returns the resulting Matrix. One of the three elementary row operations.
 
-**multiply_row(row, factor)** multiplies all the entries in a row by *factor* and returns the resulting Matrix. One of the three elementary row operations.
+**multiply_row(row, factor)** multiplies all the entries in a designated *row* by *factor* and returns the resulting Matrix. One of the three elementary row operations.
 
 **find_determinant()** finds the determinant of the Matrix on which it is used, if it exists, and stores it. Returns the determinant if it exists or None if the matrix has no determinant.
 
