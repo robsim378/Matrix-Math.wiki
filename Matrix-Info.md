@@ -31,10 +31,18 @@ The +, -, \*, \*\*, ==, and != operators have all been overloaded to work with M
 
 **gaussian_elimination()** computes the reduced row echelon form of the Matrix on which it is used and stores it. Returns the reduced row echelon form matrix.
 
-**find_solution** computes the solution of the augmented matrix it is used on and stores it. The solution can be either None if there is no solution, an n x 1 matrix where n is the number of variables if there is a unique solution, or a list of m lists where m is the number of independent variables if there are infinite solutions. Each of the m lists contains two entries: the number of the independent variable (e.g. if x2 is the independent variable, the first entry will be 2) and the n x 1 matrix representing the vector associated with that independent variable.
+**find_solution()** computes the solution of the augmented matrix it is used on and stores it. The solution can be either None if there is no solution, an n x 1 matrix where n is the number of variables if there is a unique solution, or a list of m lists where m is the number of independent variables if there are infinite solutions. Each of the m lists contains two entries: the number of the independent variable (e.g. if x2 is the independent variable, the first entry will be 2) and the n x 1 matrix representing the vector associated with that independent variable.
 
 **output_solution()** returns the solution of the Matrix  as a formatted string. If there is no solution, returns None.
 
 **find_inverse()** finds the inverse of the Matrix it is used on and returns the inverse as a Matrix if it exists or None if the Matrix has no inverse.
+
+**find_transpose()** returns the transpose of the matrix on which it is used.
+
+**find_minor(row, col)** finds the ij minor of the matrix on which it is called, where i is *row* and j is *col*. Returns None if used on a 1 x 1 matrix since there is no clear definition for the minor of its entry.
+
+**find_cofactor_matrix()** returns the cofactor matrix of the matrix on which it is called.
+
+**find_adjoint_matrix()** returns the adjoint matrix of the matrix on which it is called.
 
 **input_matrix()** allows the user to input a Matrix.
